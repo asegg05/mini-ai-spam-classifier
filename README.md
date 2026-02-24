@@ -24,3 +24,8 @@ Spam
 - Text feature extraction
 - Training and evaluating a model
 - Using GitHub for project version control
+
+##  Future Improvements
+- Use a larger dataset
+- Improve accuracy
+- Deploy as a web application
